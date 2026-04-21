@@ -1,0 +1,20 @@
+{"id":1,"full_sentence":"今日は良い天気ですね。","cloze_sentence":"今日は良い__ですね。","target_kanji":"天気","english_translation":"The weather is nice today, isn't it?","level":"N5"}
+{"id":2,"full_sentence":"私は毎日学校に行きます。","cloze_sentence":"私は毎日__に行きます。","target_kanji":"学校","english_translation":"I go to school every day.","level":"N5"}
+{"id":3,"full_sentence":"この本は面白いです。","cloze_sentence":"この__は面白いです。","target_kanji":"本","english_translation":"This book is interesting.","level":"N5"}
+{"id":4,"full_sentence":"電車で東京に行きました。","cloze_sentence":"__で東京に行きました。","target_kanji":"電車","english_translation":"I went to Tokyo by train.","level":"N5"}
+{"id":5,"full_sentence":"水を飲むことは大切です。","cloze_sentence":"__を飲むことは大切です。","target_kanji":"水","english_translation":"Drinking water is important.","level":"N5"}
+{"id":6,"full_sentence":"彼女は料理が上手です。","cloze_sentence":"彼女は__が上手です。","target_kanji":"料理","english_translation":"She is good at cooking.","level":"N4"}
+{"id":7,"full_sentence":"山の上から景色を見ました。","cloze_sentence":"山の上から__を見ました。","target_kanji":"景色","english_translation":"I saw the scenery from the top of the mountain.","level":"N4"}
+{"id":8,"full_sentence":"友達と映画を見に行きました。","cloze_sentence":"友達と__を見に行きました。","target_kanji":"映画","english_translation":"I went to see a movie with a friend.","level":"N5"}
+{"id":9,"full_sentence":"明日は試験があります。","cloze_sentence":"明日は__があります。","target_kanji":"試験","english_translation":"There is an exam tomorrow.","level":"N4"}
+{"id":10,"full_sentence":"春になると桜が咲きます。","cloze_sentence":"春になると__が咲きます。","target_kanji":"桜","english_translation":"Cherry blossoms bloom when spring comes.","level":"N4"}
+{"id":11,"full_sentence":"図書館で本を借りました。","cloze_sentence":"__で本を借りました。","target_kanji":"図書館","english_translation":"I borrowed a book from the library.","level":"N4"}
+{"id":12,"full_sentence":"新しい仕事を始めました。","cloze_sentence":"新しい__を始めました。","target_kanji":"仕事","english_translation":"I started a new job.","level":"N4"}
+{"id":13,"full_sentence":"音楽を聴くのが好きです。","cloze_sentence":"__を聴くのが好きです。","target_kanji":"音楽","english_translation":"I like listening to music.","level":"N4"}
+{"id":14,"full_sentence":"空港まで電話で連絡しました。","cloze_sentence":"空港まで__で連絡しました。","target_kanji":"電話","english_translation":"I contacted them by phone to the airport.","level":"N4"}
+{"id":15,"full_sentence":"病院で医者に診てもらいました。","cloze_sentence":"__で医者に診てもらいました。","target_kanji":"病院","english_translation":"I was seen by a doctor at the hospital.","level":"N4"}
+{"id":16,"full_sentence":"会議の準備ができました。","cloze_sentence":"__の準備ができました。","target_kanji":"会議","english_translation":"The meeting preparations are complete.","level":"N3"}
+{"id":17,"full_sentence":"経済の状況が変化しています。","cloze_sentence":"__の状況が変化しています。","target_kanji":"経済","english_translation":"The economic situation is changing.","level":"N3"}
+{"id":18,"full_sentence":"環境問題について話し合いました。","cloze_sentence":"__問題について話し合いました。","target_kanji":"環境","english_translation":"We discussed environmental issues.","level":"N3"}
+{"id":19,"full_sentence":"技術の進歩は速いです。","cloze_sentence":"__の進歩は速いです。","target_kanji":"技術","english_translation":"Technological progress is fast.","level":"N3"}
+{"id":20,"full_sentence":"交通渋滞で遅れてしまいました。","cloze_sentence":"__渋滞で遅れてしまいました。","target_kanji":"交通","english_translation":"I was late due to traffic congestion.","level":"N3"}
